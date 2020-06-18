@@ -1,16 +1,31 @@
+> **Symbol Reference :**  
 > ↻ Reaction; ◇ Minor Action; ◆ Action; ⊛ Endeavor *(Requires 10+ Minutes and Rest)*
 
-
 ## Obscura
-[T2] [[Obscura|Spells#Obscura]]
-Magically conceal; when investigating or given reason to doubt, Save: **[♦Perception vs Tier]**  
+**[T2] [[Obscura|Spells#Obscura]]:**
+Magically conceal; Save: **[♦Perception vs Tier]**  
 
-### [Illusion] Invisible
+[Burial](#Burial) *(Earth)*  
+(◆i) Your allies leave no tracks or traces on earthen ground; (◆) The ground swallows evidence of an event or conflict; (⊛) Bury objects 5m underground to retrieve later
+
+[Untether](#Channel) *(Channel)*  
+(◆i) Suppress your presence; +ADV on Stealth, step weightlessly, prevent falling, control body temperature and breathing, resist scrying attempts
+
+[Invisible](#Illusion) *(Illusion)*  
+Make a target undetectable to [Tier-1] Senses (↻) ...for a moment (1 turn); (◆i) ...for an hour; (⊛) ...for a day (while stationary)
+
+[Camoflage](#Transmutation) *(Transmutation)*  
+(◆◇) Camouflage a target to be camouflaged with the environment until moving or acting.
+
+
+
+
+
+
+<hr>
+
+### Illusion
 
 **Obscura:Invisible**  
-Conceal a target to [Tier-1] Senses;  
-(↻) Conceal for a moment (1 turn);  
-(◆i) Conceal for up to an hour;  
-(⊛) Conceal for up to a day as long as it remains within a 3m area  
-(Enhanced) Choose an additional target  
+Conceal a target to [Tier-1] Senses for (↻) ...a moment (1 turn); (◆i) ...an hour; (⊛) ...a day (if stationary)
 
