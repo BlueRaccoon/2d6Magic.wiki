@@ -11,6 +11,7 @@
 |[Water](#Water)|[Void](#Void)| [Spirit](#Spirit)|
 
 ## Air
+[[/images/ico-air.png|AIR]]
 ## Anima
 ## Ballistic
 ## Benediction
