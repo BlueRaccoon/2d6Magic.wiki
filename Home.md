@@ -11,6 +11,9 @@ A wiki reference for 2d6 Magic
 |[Lightning](#Lightning)|[Transmutation](#Transmutation)| [Scry](#Scry) |
 |[Water](#Water)|[Void](#Void)| [Spirit](#Spirit)|
 
+> *Symbol Reference :*  
+> (↻) Reaction ; (◇) Minor Action ; (◆) Action ; ( i ) Requires Concentration
+
 ## Air
 [T0] [[Gust|Air.Gust]]
 (◆) Push targets; (◇) Control wind  
@@ -32,7 +35,21 @@ A wiki reference for 2d6 Magic
 ## Distortion
 ## Earth
 ## Enchant
+
 ## Fire
+[T0] [[Embershape|Fir.Embershape]]
+(◇) Ignite/Control fires; (◆) Cause all nearby fires to explode  
+[T1] [[Fireplume|Fir.Fireplume]]
+(◇i) Hold an orb of flame as a weapon; (◆) Spray a blast of fire  
+[T2] [[Firewall|Fir.Firewall]]
+(◆i) Cause a wall of fire to errupt from the ground  
+[T3] [[Flaretower|Fir.Flaretower]]
+(◆◇) A column of extreme heat pulls targets in before exploding into a tower of flame  
+[T4] [[Slagfire|Fir.Slagfire]]
+(◆i) Prepare and fire an intensely hot beam of melting plasma; destroys wood, melts stone, etc.  
+[T5] [[Wildfire|Fir.Wildfire]]
+(◆◇i) Conjure a massive destructive fire that grows and destroys of its own accord
+
 ## Ice
 
 ## Illusion
