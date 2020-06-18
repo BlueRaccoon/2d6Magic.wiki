@@ -70,6 +70,6 @@ A wiki reference for 2d6 Magic
 ## Scry
 ## Solidics
 ## Spirit
-## Transmute
+## Transmutation
 ## Void
 ## Water
