@@ -12,7 +12,10 @@ A wiki reference for 2d6 Magic
 |[Water](#Water)|[Void](#Void)| [Spirit](#Spirit)|
 
 ## Air
-[[/images/ico-air.png|AIR]]
+
+[T0] [[Gust|Air/Gust]]
+(◇/◆) Push targets, control wind
+
 ## Anima
 ## Ballistic
 ## Benediction
