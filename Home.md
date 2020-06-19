@@ -29,11 +29,37 @@ A wiki reference for 2d6 Magic
 ~~ *(Create a massive and destructive wind funnel)*
 
 ## Anima
+[T0]
+[T1]
+[T2]
+[T3]
+[T4]
+[T5]  
+> [T2] [Obscura : Scatter](Spells#Obscura)  
+> (↻) Up to 5lb/Tier of objects run and attempt to hide nearby. *(♠Stealth=Skill+Tier)*
+
 ## Ballistic
+[T0]
+[T1]
+[T2]
+[T3]
+[T4]
+[T5]
+
 ## Benediction
+
 ## Channel
+> [T2] [Obscura : Untether](Spells#Obscura)  
+> (◆i) Suppress your presence; +ADV on Stealth, step weightlessly, prevent falling, control body temperature and breathing, resist scrying attempts
+
 ## Distortion
+
 ## Earth
+> **[T2] [[Obscura : Burial|Spells#Obscura]]**  
+> (◆i) Your allies leave no tracks or traces on earthen ground;  
+> (◆) The ground swallows evidence of an event or conflict;  
+> (⊛) Bury objects 5m underground to retrieve later
+
 ## Enchant
 
 ## Fire
@@ -66,10 +92,29 @@ A wiki reference for 2d6 Magic
 [T5] [[Falsehood|Ill.Falsehood]]
 ~~ *( Create a self-sustaining illusion that can act independently and seems real to all who perceive it )*  
 
+> **[T2] [[Obscura : Invisible|Spells#Obscura]]**   
+> Make a target undetectable to [Tier-1] Senses  
+> (↻) ...for a moment (1 turn); (◆i) ...for an hour; (⊛) ...for a day (while stationary)  
+
 ## Lightning
+
 ## Scry
+> **[T2] [[Obscura : Visionsight|Spells#Obscura]]**   
+> (◇i) Close your eyes to perceive the sightlines of others up to 12m away
+
 ## Solidics
+
 ## Spirit
+> **[T2] [[Obscura : Forget|Spells#Obscura]]**  
+> (◆) Target forgets something trivial (1week old);  
+> *Enhanced* (◆◇◇) Target forgets something significant (20min old)  
+
 ## Transmutation
+> **[T2] [[Obscura : Camouflage|Spells#Obscura]]**  
+> (◆◇) Create a thorough camouflage, concealing a target in the environment until they move or act.
+
 ## Void
+> **[T2] [[Obscura : Unknow|Spells#Obscura]]**  
+> (⊛) Persuade the Void to conceal something (person, object, location, knowledge), causing any who discover it to take Mental Damage and forget or else reveal themselves to you.
+
 ## Water
