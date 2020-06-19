@@ -9,8 +9,9 @@
 (◇i) Share an auditory hallucination, allowing private communication  
 *Enhanced* (◆i) Enchant an object; anyone who sees it shares the same hallucination
 
-[Perspective](#Messenger) *(Scry)*
+[Perspective](#Messenger) *(Scry)*  
 (◆i) See/hear from the perspective of one target you can see. You can have them see/hear from yours as well.
+
 
 
 
