@@ -5,13 +5,24 @@
 ## Convey
 + [T1] Convey : Magical Communication
 
-[Convey](#Messenger) *(Illusion)*  
+[Hallucination](#Convey) *(Illusion)*  
 (◇i) Share an auditory hallucination, allowing private communication  
 *Enhanced* (◆i) Enchant an object; anyone who sees it shares the same hallucination
 
-[Perspective](#Messenger) *(Scry)*  
+[Perspective](#Convey) *(Scry)*  
 (◆i) See/hear from the perspective of one target you can see. You can have them see/hear from yours as well.
 
+[Windspeak](#Convey) *(Air)*  
+(◆) A short message is carried on the wind (50 miles/Tier; 1 mile/2sec) *Enhanced:* Target may send a message in return.
+
+[Peephole](#Convey) *(Distortion)*  
+(◇) Open a small peephole 5m away somewhere you see or have been. Sound and light pass through it, but not physical matter. *Enhanced:* Open a peephole up to 50m away
+
+[Messenger](#Convey) *(Anima)*  
+(◆) Animate a small object to carry a note or package to a person or location you describe. It will search for up to 1 day/Tier before collapsing. *(Enhanced)* Messenger can be capable of gliding, swimming, climbing, or other special movement
+
+[Mirroring](#Convey) *(Enchant)*  
+Enchant two identical object to remain clones of each other (while at most 10 miles apart). Lasts 1 Day *Enhanced:* Duration or Range x10
 
 
 
