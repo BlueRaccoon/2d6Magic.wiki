@@ -1,6 +1,6 @@
 A wiki reference for 2d6 Magic
 
-## Spell Schools
+## Basic Spells
 
 |Element|World|Soul|
 |--|--|--|
