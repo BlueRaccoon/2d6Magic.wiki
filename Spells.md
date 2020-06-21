@@ -21,7 +21,7 @@
 [Messenger](#Convey) *(Anima)*  
 (◆) Animate a small object to carry a note or package to a person or location you describe. It will search for up to 1 day/Tier before collapsing. *(Enhanced)* Messenger can be capable of gliding, swimming, climbing, or other special movement
 
-[Mirroring](#Convey) *(Enchant)*  
+[Mirror Link](#Convey) *(Enchant)*  
 Enchant two identical object to remain clones of each other (while at most 10 miles apart). Lasts 1 Day *Enhanced:* Duration or Range x10
 
 
